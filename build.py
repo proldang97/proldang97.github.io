@@ -202,6 +202,9 @@ def build_recipe(lang, rec):
             f'<li><label><input type="checkbox" id="ing-{i}"><span><span class="item">{escape(ing["item"])}</span>{note}</span></label></li>'
         )
     steps = "".join(f"<li><span>{escape(s)}</span></li>" for s in r["steps"])
+    tip = ""
+    if r.get("tip"):
+        tip = f'<aside class="tip"><h2>💡 {escape(T(lang, "tip"))}</h2><p>{escape(r["tip"])}</p></aside>'
     video = rec.get("video")
     video_btn = ""
     if video:
@@ -233,6 +236,7 @@ def build_recipe(lang, rec):
       <h2>{escape(T(lang, 'steps'))}</h2>
       <ol class="steps">{steps}</ol>
     </section>
+    {tip}
   </article>
 </div>"""
     alternates = {l: recipe_path(l, rec["slug"]) for l in LANGS}

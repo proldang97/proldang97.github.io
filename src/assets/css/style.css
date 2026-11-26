@@ -266,3 +266,8 @@ a.card:hover h3 { color: var(--accent); }
 /* Home hero illustration (square, shown whole) */
 .hero-photo.hero-art { aspect-ratio: 1 / 1; }
 @media (max-width: 760px) { .hero-photo.hero-art { aspect-ratio: 1 / 1; } }
+
+/* Recipe tip ("Dato") */
+.tip { background: var(--surface); border-left: 3px solid var(--accent); border-radius: var(--radius); padding: 20px 24px; }
+.tip h2 { margin: 0 0 8px; font-size: 1.2rem; font-style: italic; font-weight: 400; }
+.tip p { margin: 0; }

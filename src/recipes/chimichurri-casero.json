@@ -1,0 +1,58 @@
+{
+  "slug": "chimichurri-casero",
+  "order": 7,
+  "image": "chimichurri-casero.jpg",
+  "video": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7712195354921422098"},
+  "es": {
+    "title": "Chimichurri casero",
+    "summary": "Chimichurri de perejil fresco, orégano, ajo y un toque picante, que mejora cada vez que lo vuelves a preparar.",
+    "ingredients": [
+      {"item": "Un manojo de perejil fresco"},
+      {"item": "Dos cucharadas de orégano seco"},
+      {"item": "Una cucharada de ajo picado"},
+      {"item": "Una cucharada de pimentón dulce", "note": "en Colombia: paprika dulce"},
+      {"item": "Una cucharada de vinagre de manzana"},
+      {"item": "Pimienta negra molida al gusto"},
+      {"item": "Dos cayenas secas picadas", "note": "en Colombia: ají seco"},
+      {"item": "Un poco de agua tibia"},
+      {"item": "Aceite de oliva"}
+    ],
+    "steps": [
+      "Mezclar el orégano con el ajo, el pimentón dulce, la pimienta negra y las cayenas.",
+      "Verter un poco de agua tibia para ablandar todo y que el chimichurri quede con una textura suave.",
+      "Agregar el perejil picado, con pocos tallos de ser posible.",
+      "Añadir una cucharada de vinagre de manzana.",
+      "Verter el aceite hasta que se vea una mezcla homogénea.",
+      "Mezclar todo.",
+      "Guardar en un recipiente sellado.",
+      "Disfrutar."
+    ],
+    "tip": "Le puedes ir dando vida al chimichurri cada vez que se te vaya acabando. Solo le agregas un poco de cada ingrediente y así te puede durar semanas y meses. Lo que queda le irá dando un toque especial a los nuevos ingredientes, así que cada vez que lo hagas, tu chimichurri irá subiendo de nivel."
+  },
+  "en": {
+    "title": "Homemade chimichurri",
+    "summary": "Chimichurri with fresh parsley, oregano, garlic and a spicy kick, and it gets better every time you top it up.",
+    "ingredients": [
+      {"item": "A bunch of fresh parsley"},
+      {"item": "Two tablespoons of dried oregano"},
+      {"item": "One tablespoon of minced garlic"},
+      {"item": "One tablespoon of sweet paprika"},
+      {"item": "One tablespoon of apple cider vinegar"},
+      {"item": "Ground black pepper to taste"},
+      {"item": "Two dried cayenne chilies, chopped"},
+      {"item": "A little warm water"},
+      {"item": "Olive oil"}
+    ],
+    "steps": [
+      "Mix the oregano with the garlic, sweet paprika, black pepper and chilies.",
+      "Pour in a little warm water to soften everything so the chimichurri gets a smooth texture.",
+      "Add the chopped parsley, with as few stems as possible.",
+      "Add a tablespoon of apple cider vinegar.",
+      "Pour in the oil until the mixture looks even.",
+      "Mix everything together.",
+      "Store in a sealed container.",
+      "Enjoy."
+    ],
+    "tip": "You can keep your chimichurri alive whenever it starts running low. Just add a little of each ingredient and it can last for weeks or even months. What's left in the jar gives the new ingredients a special touch, so every time you do it, your chimichurri levels up."
+  }
+}
