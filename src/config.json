@@ -21,6 +21,15 @@
       "url": "https://www.instagram.com/pablo.roldan.g/"
     }
   ],
+  "categories": [
+    {"id": "salsas", "emoji": "🥫", "es": "Salsas", "en": "Sauces"},
+    {"id": "cremas", "emoji": "🍲", "es": "Cremas y sopas", "en": "Soups"},
+    {"id": "burgers", "emoji": "🍔", "es": "Burgers y antojos", "en": "Burgers & treats"},
+    {"id": "mar", "emoji": "🐟", "es": "Del mar", "en": "Seafood"}
+  ],
+  "tags": [
+    {"id": "vegetariana", "emoji": "🌱", "es": "Vegetariana", "en": "Vegetarian"}
+  ],
   "coming_soon": {
     "es": [],
     "en": []
@@ -45,6 +54,9 @@
       "back": "Todas las recetas",
       "tick_hint": "Marca lo que ya tienes.",
       "tip": "Dato",
+      "all": "Todas",
+      "filter_label": "Filtrar recetas",
+      "no_results": "Pronto habrá recetas aquí.",
       "cookies_text": "Uso cookies de Google Analytics para saber qué recetas gustan más. Solo se activan si las aceptas.",
       "accept": "Aceptar",
       "reject": "Rechazar",
@@ -73,6 +85,9 @@
       "back": "All recipes",
       "tick_hint": "Tick what you already have.",
       "tip": "Tip",
+      "all": "All",
+      "filter_label": "Filter recipes",
+      "no_results": "Recipes coming soon.",
       "cookies_text": "I use Google Analytics cookies to learn which recipes people like most. They only turn on if you accept.",
       "accept": "Accept",
       "reject": "Reject",

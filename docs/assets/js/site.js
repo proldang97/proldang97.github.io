@@ -77,6 +77,56 @@
     track(name, params);
   });
 
+  // --- Home: category filter buttons ---------------------------------------
+  // Shareable links: index.html?cat=salsas opens with that filter on.
+  var filterBar = document.querySelector(".filters");
+  if (filterBar) {
+    var chips = filterBar.querySelectorAll(".chip");
+    var cards = document.querySelectorAll(".grid .card");
+    var empty = document.querySelector(".no-results");
+    var validIds = Array.prototype.map.call(chips, function (c) { return c.getAttribute("data-filter"); });
+
+    function applyFilter(id) {
+      var shown = 0;
+      Array.prototype.forEach.call(cards, function (card) {
+        var tags = (card.getAttribute("data-filters") || "").split(" ");
+        var show = id === "all" || tags.indexOf(id) !== -1;
+        card.hidden = !show;
+        if (show) shown++;
+      });
+      Array.prototype.forEach.call(chips, function (c) {
+        var on = c.getAttribute("data-filter") === id;
+        c.setAttribute("aria-pressed", on ? "true" : "false");
+        // On phones the button row scrolls sideways: keep the active one visible.
+        if (on && filterBar.scrollWidth > filterBar.clientWidth) {
+          filterBar.scrollLeft = Math.max(0, c.offsetLeft - filterBar.offsetLeft - 16);
+        }
+      });
+      if (empty) empty.hidden = shown > 0;
+      try {
+        var url = new URL(location.href);
+        if (id === "all") url.searchParams.delete("cat"); else url.searchParams.set("cat", id);
+        history.replaceState(null, "", url.pathname + url.search + url.hash);
+      } catch (e) {}
+    }
+
+    filterBar.hidden = false;
+    filterBar.addEventListener("click", function (e) {
+      var chip = e.target.closest(".chip");
+      if (!chip) return;
+      var id = chip.getAttribute("data-filter");
+      applyFilter(id);
+      track("filter_recipes", { category: id });
+    });
+
+    var start = new URLSearchParams(location.search).get("cat");
+    if (start && validIds.indexOf(start) !== -1) {
+      applyFilter(start);
+      var section = document.getElementById("recetas");
+      if (section) section.scrollIntoView();
+    }
+  }
+
   // --- Recipe page buttons -------------------------------------------------
   var copyBtn = document.getElementById("copy-ingredients");
   if (copyBtn) {

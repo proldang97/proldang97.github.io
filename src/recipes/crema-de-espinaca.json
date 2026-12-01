@@ -1,6 +1,8 @@
 {
   "slug": "crema-de-espinaca",
   "order": 5,
+  "category": "cremas",
+  "tags": ["vegetariana"],
   "image": "crema-de-espinaca.jpg",
   "video": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7705941198422265106"},
   "es": {
@@ -13,7 +15,7 @@
       {"item": "Espinacas frescas (un buen puñado)"},
       {"item": "Agua (lo justo para cubrir las verduras)"},
       {"item": "Un cubo de mantequilla"},
-      {"item": "Salsa inglesa o soja", "note": "en España: salsa Worcestershire"},
+      {"item": "Salsa inglesa o soja", "note": "en España: salsa Worcestershire · si eres vegetariano, usa soja"},
       {"item": "Sal y pimienta al gusto"},
       {"item": "Para decorar: nata líquida y patatas de paquete", "note": "en Colombia: crema de leche y papas fritas de paquete"}
     ],
@@ -36,7 +38,7 @@
       {"item": "Fresh spinach (a good handful)"},
       {"item": "Water (just enough to cover the vegetables)"},
       {"item": "A cube of butter"},
-      {"item": "Worcestershire sauce or soy sauce"},
+      {"item": "Worcestershire sauce or soy sauce", "note": "vegetarian? use soy sauce"},
       {"item": "Salt and pepper to taste"},
       {"item": "To garnish: single cream and bagged potato chips (crisps)"}
     ],

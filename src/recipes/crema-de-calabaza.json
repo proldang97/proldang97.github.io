@@ -1,6 +1,8 @@
 {
   "slug": "crema-de-calabaza",
   "order": 8,
+  "category": "cremas",
+  "tags": ["vegetariana"],
   "image": "crema-de-calabaza.jpg",
   "video": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7714329347879914770"},
   "es": {
@@ -15,7 +17,7 @@
       {"item": "Crema de leche", "note": "en España: nata para cocinar"},
       {"item": "Sal"},
       {"item": "Pimienta"},
-      {"item": "Salsa inglesa", "note": "en España: salsa Worcestershire"},
+      {"item": "Salsa inglesa", "note": "en España: salsa Worcestershire · si eres vegetariano, usa salsa de soja"},
       {"item": "Queso emmental"}
     ],
     "steps": [
@@ -42,7 +44,7 @@
       {"item": "Cooking cream"},
       {"item": "Salt"},
       {"item": "Pepper"},
-      {"item": "Worcestershire sauce"},
+      {"item": "Worcestershire sauce", "note": "vegetarian? use soy sauce"},
       {"item": "Emmental cheese"}
     ],
     "steps": [

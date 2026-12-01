@@ -271,3 +271,25 @@ a.card:hover h3 { color: var(--accent); }
 .tip { background: var(--surface); border-left: 3px solid var(--accent); border-radius: var(--radius); padding: 20px 24px; }
 .tip h2 { margin: 0 0 8px; font-size: 1.2rem; font-style: italic; font-weight: 400; }
 .tip p { margin: 0; }
+
+/* Recipe filters and labels */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: -8px 0 28px; }
+.chip {
+  font: inherit; font-size: 0.92rem; font-weight: 600; cursor: pointer; white-space: nowrap;
+  padding: 8px 16px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--ink);
+}
+.chip:hover { border-color: var(--ink); }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.card[hidden], .filters[hidden] { display: none; }
+.no-results { color: var(--muted); margin: 0; }
+.labels { display: flex; flex-wrap: wrap; gap: 6px; }
+.label {
+  font-size: 0.78rem; font-weight: 600; color: var(--muted); background: var(--surface);
+  padding: 3px 10px; border-radius: 999px; text-decoration: none;
+}
+a.label:hover { color: var(--accent); }
+@media (max-width: 760px) {
+  .filters { flex-wrap: nowrap; overflow-x: auto; margin-inline: -16px; padding: 2px 16px 6px; scrollbar-width: none; }
+  .filters::-webkit-scrollbar { display: none; }
+}
+#recetas { scroll-margin-top: 72px; }

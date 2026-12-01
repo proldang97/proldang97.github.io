@@ -1,6 +1,8 @@
 {
   "slug": "salsa-verde",
   "order": 6,
+  "category": "salsas",
+  "tags": ["vegetariana"],
   "image": "salsa-verde.jpg",
   "video": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7710300264099564818"},
   "es": {

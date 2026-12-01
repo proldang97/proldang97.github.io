@@ -1,6 +1,7 @@
 {
   "slug": "panne-cook",
   "order": 3,
+  "category": "burgers",
   "image": "panne-cook.jpg",
   "cuisine": "Colombiana",
   "video": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7264278449945120005"},

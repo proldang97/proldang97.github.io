@@ -1,6 +1,7 @@
 {
   "slug": "hamburguesa-pr7",
   "order": 2,
+  "category": "burgers",
   "image": "hamburguesa-pr7.jpg",
   "video": {
     "platform": "TikTok",

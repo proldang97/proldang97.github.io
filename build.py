@@ -70,6 +70,20 @@ def social_links(location):
     )
 
 
+CATS = {c["id"]: c for c in config["categories"]}
+TAGS = {t["id"]: t for t in config["tags"]}
+
+
+def cat_label(lang, cid):
+    c = CATS[cid]
+    return f'{c["emoji"]} {c[lang]}'
+
+
+def tag_label(lang, tid):
+    t = TAGS[tid]
+    return f'{t["emoji"]} {t[lang]}'
+
+
 def photo_html(lang, rel, rec, title, cls_attrs=''):
     """The recipe photo, or a placeholder while the photo is missing."""
     if rec.get("image"):
@@ -158,11 +172,17 @@ def build_home(lang):
     cards = []
     for rec in recipes:
         r = rec[lang]
+        labels = "".join(
+            f'<span class="label">{escape(lbl)}</span>'
+            for lbl in ([cat_label(lang, rec["category"])] if rec.get("category") else [])
+            + [tag_label(lang, t) for t in rec.get("tags", [])]
+        )
         cards.append(
             f'<a class="card" href="{T(lang, "recipes_dir")}/{rec["slug"]}.html" data-track="select_recipe" '
-            f'data-p-recipe-name="{rec["slug"]}" data-p-location="grid">'
+            f'data-p-recipe-name="{rec["slug"]}" data-p-location="grid" '
+            f'data-filters="{escape(" ".join([rec.get("category", "")] + rec.get("tags", [])).strip())}">'
             + photo_html(lang, rel, rec, r["title"], ' loading="lazy"')
-            + f'<div class="card-body"><h3>{escape(r["title"])}</h3><p>{escape(r["summary"])}</p>'
+            + f'<div class="card-body"><div class="labels">{labels}</div><h3>{escape(r["title"])}</h3><p>{escape(r["summary"])}</p>'
             f'<span class="more">{escape(T(lang, "view_recipe"))} →</span></div></a>'
         )
     for soon in config["coming_soon"][lang]:
@@ -170,6 +190,13 @@ def build_home(lang):
             f'<div class="card soon"><div class="placeholder">{escape(T(lang, "coming_soon"))}</div>'
             f'<div class="card-body"><h3>{escape(soon)}</h3></div></div>'
         )
+    chips = [("all", T(lang, "all"))]
+    chips += [(c["id"], cat_label(lang, c["id"])) for c in config["categories"]]
+    chips += [(t["id"], tag_label(lang, t["id"])) for t in config["tags"]]
+    filters = "".join(
+        f'<button type="button" class="chip" data-filter="{fid}" aria-pressed="{"true" if fid == "all" else "false"}">{escape(lbl)}</button>'
+        for fid, lbl in chips
+    )
     body = f"""<section class="hero">
   <div class="wrap">
     <div class="hero-text">
@@ -184,7 +211,9 @@ def build_home(lang):
 <section class="recipes" id="recetas">
   <div class="wrap">
     <h2>{escape(T(lang, 'recipes'))}</h2>
+    <div class="filters" role="group" aria-label="{escape(T(lang, 'filter_label'))}" hidden>{filters}</div>
     <div class="grid">{''.join(cards)}</div>
+    <p class="no-results" hidden>{escape(T(lang, 'no_results'))}</p>
   </div>
 </section>"""
     alternates = {l: home_path(l) for l in LANGS}
@@ -202,6 +231,15 @@ def build_recipe(lang, rec):
             f'<li><label><input type="checkbox" id="ing-{i}"><span><span class="item">{escape(ing["item"])}</span>{note}</span></label></li>'
         )
     steps = "".join(f"<li><span>{escape(s)}</span></li>" for s in r["steps"])
+    links = []
+    if rec.get("category"):
+        links.append((rec["category"], cat_label(lang, rec["category"])))
+    links += [(t, tag_label(lang, t)) for t in rec.get("tags", [])]
+    recipe_labels = ""
+    if links:
+        recipe_labels = '<div class="labels">' + "".join(
+            f'<a class="label" href="../index.html?cat={fid}#recetas">{escape(lbl)}</a>' for fid, lbl in links
+        ) + "</div>"
     tip = ""
     if r.get("tip"):
         tip = f'<aside class="tip"><h2>💡 {escape(T(lang, "tip"))}</h2><p>{escape(r["tip"])}</p></aside>'
@@ -220,6 +258,7 @@ def build_recipe(lang, rec):
   <div class="recipe-photo">{photo_html(lang, rel, rec, r['title'], ' width="680" height="1400"')}</div>
   <article class="recipe-main">
     <div class="recipe-intro">
+      {recipe_labels}
       <h1>{escape(r['title'])}</h1>
       <p class="summary">{escape(r['summary'])}</p>
       <div class="actions">

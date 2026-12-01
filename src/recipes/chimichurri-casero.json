@@ -1,6 +1,8 @@
 {
   "slug": "chimichurri-casero",
   "order": 7,
+  "category": "salsas",
+  "tags": ["vegetariana"],
   "image": "chimichurri-casero.jpg",
   "video": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7712195354921422098"},
   "es": {
