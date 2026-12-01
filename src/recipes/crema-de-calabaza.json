@@ -1,0 +1,60 @@
+{
+  "slug": "crema-de-calabaza",
+  "order": 8,
+  "image": "crema-de-calabaza.jpg",
+  "video": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7714329347879914770"},
+  "es": {
+    "title": "Crema de calabaza",
+    "summary": "Crema suave de calabaza, zanahoria y papa, con un toque de crema de leche y cubos de queso emmental por encima.",
+    "ingredients": [
+      {"item": "Calabaza", "note": "en Colombia: ahuyama"},
+      {"item": "Zanahoria"},
+      {"item": "Cebolla"},
+      {"item": "Papa", "note": "en España: patata"},
+      {"item": "Agua con sal, para hervir"},
+      {"item": "Crema de leche", "note": "en España: nata para cocinar"},
+      {"item": "Sal"},
+      {"item": "Pimienta"},
+      {"item": "Salsa inglesa", "note": "en España: salsa Worcestershire"},
+      {"item": "Queso emmental"}
+    ],
+    "steps": [
+      "Cortar los vegetales.",
+      "Ponerlos a hervir durante 10 minutos en agua con sal.",
+      "Una vez haya transcurrido el tiempo, licuar con poca agua.",
+      "Pasar esta mezcla espesa nuevamente al recipiente de cocción.",
+      "Salpimentar y echar unas gotas de salsa inglesa y un poco de crema de leche.",
+      "Revolver y dejar cocinando unos 7 minutos a fuego bajo.",
+      "Servir en un plato y decorar con cubos de queso emmental.",
+      "Disfrutar."
+    ],
+    "tip": "¿Sabías que la calabaza, aunque la conocemos como una verdura, técnicamente es una fruta? Además de su sabor dulce y versatilidad en la cocina, es un alimento súper ligero: aproximadamente el 92% es agua y apenas aporta 26 calorías por cada 100 gramos. También es rica en betacarotenos, que nuestro cuerpo transforma en vitamina A, esencial para la salud visual y el sistema inmunológico. ¡Nutrición y sabor en un mismo ingrediente!"
+  },
+  "en": {
+    "title": "Pumpkin soup",
+    "summary": "A smooth soup of pumpkin, carrot and potato, with a touch of cream and cubes of Emmental cheese on top.",
+    "ingredients": [
+      {"item": "Pumpkin or butternut squash"},
+      {"item": "Carrot"},
+      {"item": "Onion"},
+      {"item": "Potato"},
+      {"item": "Salted water, for boiling"},
+      {"item": "Cooking cream"},
+      {"item": "Salt"},
+      {"item": "Pepper"},
+      {"item": "Worcestershire sauce"},
+      {"item": "Emmental cheese"}
+    ],
+    "steps": [
+      "Cut the vegetables.",
+      "Boil them for 10 minutes in salted water.",
+      "Once the time is up, blend with a little water.",
+      "Pour this thick mixture back into the pot.",
+      "Season with salt and pepper, and add a few drops of Worcestershire sauce and a little cream.",
+      "Stir and let it cook for about 7 minutes on low heat.",
+      "Serve in a bowl and top with cubes of Emmental cheese.",
+      "Enjoy."
+    ],
+    "tip": "Did you know that pumpkin, even though we think of it as a vegetable, is technically a fruit? Besides its sweet flavor and versatility in the kitchen, it's super light: about 92% of it is water and it has only 26 calories per 100 grams. It's also rich in beta-carotene, which our body turns into vitamin A, essential for healthy eyes and the immune system. Nutrition and flavor in one ingredient!"
+  }
+}
