@@ -1,0 +1,57 @@
+{
+  "slug": "new-york-steak",
+  "order": 9,
+  "category": "carnes",
+  "image": "new-york-steak.jpg",
+  "video": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7390916418314784006"},
+  "es": {
+    "title": "New York Steak",
+    "summary": "Corte New York sellado en la sartén y terminado con mantequilla, con papas en bastones hechas en air fryer.",
+    "ingredients": [
+      {"item": "Corte New York"},
+      {"item": "Sal"},
+      {"item": "Pimienta"},
+      {"item": "Papas", "note": "en España: patatas"},
+      {"item": "Aceite de oliva"},
+      {"item": "Condimento de limón-pimienta"},
+      {"item": "Pimienta roja"},
+      {"item": "Mantequilla"}
+    ],
+    "steps": [
+      "Salpimentar el New York.",
+      "Cortar las papas en bastones.",
+      "Lavar las papas y ponerlas a hervir 5 minutos.",
+      "Una vez hervidas, pasarlas al air fryer durante 20 minutos a 180°.",
+      "Mientras tanto, sofreír el New York en aceite caliente.",
+      "Sellarlo por ambos lados, luego echar mantequilla y bajar el fuego.",
+      "Servir.",
+      "¡A disfrutar!"
+    ],
+    "tip": "El New York Steak y el Ribeye son cortes vecinos, pero no iguales. El Ribeye tiene más infiltración de grasa (marmoleo), mientras que el New York suele ofrecer una textura más firme y una carne con sabor intenso."
+  },
+  "en": {
+    "title": "New York Steak",
+    "summary": "A New York strip seared in the pan and finished with butter, served with air-fryer potato wedges.",
+    "ingredients": [
+      {"item": "New York strip steak"},
+      {"item": "Salt"},
+      {"item": "Pepper"},
+      {"item": "Potatoes"},
+      {"item": "Olive oil"},
+      {"item": "Lemon pepper seasoning"},
+      {"item": "Red pepper flakes"},
+      {"item": "Butter"}
+    ],
+    "steps": [
+      "Season the steak with salt and pepper.",
+      "Cut the potatoes into sticks.",
+      "Rinse the potatoes and boil them for 5 minutes.",
+      "Once boiled, put them in the air fryer for 20 minutes at 180°C.",
+      "Meanwhile, fry the steak in hot oil.",
+      "Sear it on both sides, then add butter and lower the heat.",
+      "Serve.",
+      "Enjoy!"
+    ],
+    "tip": "The New York strip and the ribeye are neighboring cuts, but they're not the same. The ribeye has more fat running through it (marbling), while the New York usually has a firmer texture and an intense beefy flavor."
+  }
+}

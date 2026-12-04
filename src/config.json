@@ -25,6 +25,7 @@
     {"id": "salsas", "emoji": "🥫", "es": "Salsas", "en": "Sauces"},
     {"id": "cremas", "emoji": "🍲", "es": "Cremas y sopas", "en": "Soups"},
     {"id": "burgers", "emoji": "🍔", "es": "Burgers y antojos", "en": "Burgers & treats"},
+    {"id": "carnes", "emoji": "🥩", "es": "Carnes", "en": "Meat"},
     {"id": "mar", "emoji": "🐟", "es": "Del mar", "en": "Seafood"}
   ],
   "tags": [
