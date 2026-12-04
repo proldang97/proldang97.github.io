@@ -1,0 +1,58 @@
+{
+  "slug": "palitos-de-mozzarella",
+  "order": 10,
+  "category": "burgers",
+  "tags": ["vegetariana"],
+  "image": "palitos-de-mozzarella.jpg",
+  "video": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7254025643237707013"},
+  "es": {
+    "title": "Palitos de mozzarella",
+    "summary": "Bastones de mozzarella con doble empanizado de panko y paprika, fritos hasta quedar dorados por fuera y fundidos por dentro.",
+    "ingredients": [
+      {"item": "Queso mozzarella"},
+      {"item": "Panko o pan rallado"},
+      {"item": "Paprika", "note": "en España: pimentón"},
+      {"item": "Huevo"},
+      {"item": "Harina"},
+      {"item": "Aceite para freír"},
+      {"item": "Salsa de tu elección"}
+    ],
+    "steps": [
+      "Cortar la mozzarella en bastones gruesos.",
+      "Mezclar el panko con la paprika para tener una base con sabor.",
+      "Pasar la mozzarella por harina, luego por huevo y luego por el panko.",
+      "Repetir este proceso dos veces con cada bastón.",
+      "Llevar al congelador para que todo se adhiera bien.",
+      "Después de 30 minutos, freír en aceite bien caliente.",
+      "Sacar cuando tengan un color dorado.",
+      "Servir con la salsa de tu elección para acompañar.",
+      "Disfrutar."
+    ],
+    "tip": "Para tus palitos de mozzarella, utiliza mozzarella de baja humedad en bloque, córtala en bastones, empanízala dos veces y congélala antes de freír. Así tendrás muchas más posibilidades de conseguir ese exterior doradito y ese interior fundido sin que el queso se escape. 🔥"
+  },
+  "en": {
+    "title": "Mozzarella sticks",
+    "summary": "Mozzarella sticks with a double panko and paprika coating, fried until golden outside and melty inside.",
+    "ingredients": [
+      {"item": "Mozzarella cheese"},
+      {"item": "Panko or breadcrumbs"},
+      {"item": "Paprika"},
+      {"item": "Egg"},
+      {"item": "Flour"},
+      {"item": "Oil for frying"},
+      {"item": "Dipping sauce of your choice"}
+    ],
+    "steps": [
+      "Cut the mozzarella into thick sticks.",
+      "Mix the panko with the paprika for a flavorful coating.",
+      "Dip the mozzarella in flour, then egg, then panko.",
+      "Repeat this twice with each stick.",
+      "Put them in the freezer so the coating sticks well.",
+      "After 30 minutes, fry them in very hot oil.",
+      "Take them out when they're golden.",
+      "Serve with the sauce of your choice.",
+      "Enjoy."
+    ],
+    "tip": "For your mozzarella sticks, use low-moisture block mozzarella, cut it into sticks, bread them twice and freeze them before frying. That gives you a much better chance of a golden outside and a melty inside without the cheese leaking out. 🔥"
+  }
+}
