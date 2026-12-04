@@ -1,0 +1,81 @@
+{
+  "slug": "chicken-sandwich",
+  "order": 11,
+  "category": "burgers",
+  "image": "chicken-sandwich.jpg",
+  "video": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7333435427266923781"},
+  "es": {
+    "title": "Chicken sandwich",
+    "summary": "Pechuga apanada en panko con paprika, ajo y orégano, frita hasta quedar dorada, con coleslaw de repollo morado y zanahoria en pan tostado.",
+    "ingredients": [
+      {"item": "Filete de pechuga de pollo"},
+      {"item": "Harina"},
+      {"item": "Huevo"},
+      {"item": "Panko o pan rallado"},
+      {"item": "Paprika", "note": "en España: pimentón"},
+      {"item": "Ajo en polvo"},
+      {"item": "Orégano seco"},
+      {"item": "Aceite para freír"},
+      {"item": "Zanahoria"},
+      {"item": "Repollo morado", "note": "en España: col lombarda"},
+      {"item": "Yogur griego"},
+      {"item": "Mostaza"},
+      {"item": "Miel"},
+      {"item": "Pimienta"},
+      {"item": "Sal"},
+      {"item": "Pan al gusto"}
+    ],
+    "steps": [
+      "Filetear la pechuga.",
+      "Sazonar el panko con paprika, ajo en polvo y orégano seco.",
+      "Apanar la pechuga en harina, luego en huevo y terminar en el panko.",
+      "Llevar al congelador para que todo se adhiera bien.",
+      "Rallar una zanahoria.",
+      "Cortar el repollo morado en tiras.",
+      "Hacer un coleslaw mezclando la zanahoria, el repollo morado, yogur griego, mostaza, miel, pimienta y sal.",
+      "Freír el pollo en aceite caliente.",
+      "Una vez dorado, ponerlo encima de un pan tostado.",
+      "Añadir el coleslaw.",
+      "Cerrar con la otra tapa del pan.",
+      "¡A disfrutar!"
+    ],
+    "tip": "Si quieres potenciar todavía más el crujiente, añade un poquito de buttermilk (suero de leche) a la harina de rebozado y mezcla con los dedos para crear pequeños grumos. Esos grumitos se convertirán en pequeñas capas crujientes al freír."
+  },
+  "en": {
+    "title": "Chicken sandwich",
+    "summary": "Chicken breast coated in panko with paprika, garlic and oregano, fried until golden, with a red cabbage and carrot coleslaw on a toasted bun.",
+    "ingredients": [
+      {"item": "Chicken breast fillet"},
+      {"item": "Flour"},
+      {"item": "Egg"},
+      {"item": "Panko or breadcrumbs"},
+      {"item": "Paprika"},
+      {"item": "Garlic powder"},
+      {"item": "Dried oregano"},
+      {"item": "Oil for frying"},
+      {"item": "Carrot"},
+      {"item": "Red cabbage"},
+      {"item": "Greek yogurt"},
+      {"item": "Mustard"},
+      {"item": "Honey"},
+      {"item": "Pepper"},
+      {"item": "Salt"},
+      {"item": "Bread or buns of your choice"}
+    ],
+    "steps": [
+      "Slice the chicken breast into fillets.",
+      "Season the panko with paprika, garlic powder and dried oregano.",
+      "Coat the chicken in flour, then egg, and finish with the panko.",
+      "Put it in the freezer so the coating sticks well.",
+      "Grate a carrot.",
+      "Cut the red cabbage into thin strips.",
+      "Make a coleslaw by mixing the carrot, red cabbage, Greek yogurt, mustard, honey, pepper and salt.",
+      "Fry the chicken in hot oil.",
+      "Once golden, place it on a toasted bun.",
+      "Add the coleslaw.",
+      "Close with the top of the bun.",
+      "Enjoy!"
+    ],
+    "tip": "To make it even crunchier, add a little buttermilk to the flour and mix it with your fingers to make small clumps. Those little clumps turn into extra crispy layers when you fry it."
+  }
+}
