@@ -1,0 +1,59 @@
+{
+  "slug": "ceviche-de-chicharron",
+  "order": 12,
+  "category": "carnes",
+  "image": "ceviche-de-chicharron.jpg",
+  "video": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7717033198160448786"},
+  "es": {
+    "title": "Ceviche de chicharrón",
+    "summary": "Chicharrón crujiente hecho en air fryer, bañado con cebolla roja en julianas, limón, cilantro y aceite de oliva.",
+    "ingredients": [
+      {"item": "Chicharrón", "note": "en España: panceta de cerdo"},
+      {"item": "Cebolla roja", "note": "en España: cebolla morada"},
+      {"item": "Sal"},
+      {"item": "Limón", "note": "en España: lima"},
+      {"item": "Cilantro"},
+      {"item": "Pimienta"},
+      {"item": "Aceite de oliva"}
+    ],
+    "steps": [
+      "Porcionar el chicharrón en pedazos pequeños.",
+      "Cubrirlo con sal durante unos 20 minutos para deshidratar la grasa.",
+      "Cortar una cebolla roja en julianas finas.",
+      "Ponerla en agua fría durante un rato para que coja crocancia.",
+      "Pasado el tiempo, retirar el exceso de sal y grasa del chicharrón.",
+      "Adobarlo con limón y pimienta.",
+      "Pasarlo al air fryer en dos etapas: primero 15 minutos a 180°, voltear y luego 10 minutos más a 160°.",
+      "Escurrir la cebolla y adobarla con pimienta negra, cilantro, limón y aceite de oliva.",
+      "Una vez listo el chicharrón, emplatar y bañarlo con la cebolla.",
+      "¡A disfrutar!"
+    ],
+    "tip": "La clave está en la cebolla: es la que le da ese toque \"acevichado\" al chicharrón. Córtala lo más delgada posible, porque queremos que realce los sabores sin robarse el protagonismo con un sabor fuerte, que es lo que pasa cuando queda gruesa."
+  },
+  "en": {
+    "title": "Pork belly ceviche",
+    "summary": "Crispy air-fryer pork belly topped with thinly sliced red onion, lime, cilantro and olive oil.",
+    "ingredients": [
+      {"item": "Pork belly (chicharrón)"},
+      {"item": "Red onion"},
+      {"item": "Salt"},
+      {"item": "Lime"},
+      {"item": "Cilantro"},
+      {"item": "Pepper"},
+      {"item": "Olive oil"}
+    ],
+    "steps": [
+      "Cut the pork belly into small pieces.",
+      "Cover it with salt for about 20 minutes to draw out the fat.",
+      "Slice a red onion into thin strips.",
+      "Soak it in cold water for a while so it gets crunchy.",
+      "When the time is up, remove the excess salt and fat from the pork.",
+      "Season it with lime and pepper.",
+      "Air-fry it in two stages: first 15 minutes at 180°C, flip it, then 10 more minutes at 160°C.",
+      "Drain the onion and season it with black pepper, cilantro, lime and olive oil.",
+      "When the pork is ready, plate it and top it with the onion.",
+      "Enjoy!"
+    ],
+    "tip": "The key is the onion: it's what gives the pork that ceviche touch. Slice it as thin as you can, because you want it to lift the flavors without stealing the show, which is what happens when it's too thick and its taste gets too strong."
+  }
+}
