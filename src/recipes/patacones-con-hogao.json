@@ -1,0 +1,63 @@
+{
+  "slug": "patacones-con-hogao",
+  "order": 13,
+  "category": "burgers",
+  "tags": ["vegetariana"],
+  "image": "patacones-con-hogao.jpg",
+  "es": {
+    "title": "Patacones con hogao",
+    "summary": "Patacones de plátano verde, fritos dos veces hasta quedar dorados y crujientes, con hogao casero de tomate, cebolla larga y cilantro por encima.",
+    "ingredients": [
+      {"item": "Plátano verde", "note": "en España: plátano macho verde"},
+      {"item": "Tomate"},
+      {"item": "Cebolla larga", "note": "en España: cebolleta · solo el tallo verde"},
+      {"item": "Cilantro"},
+      {"item": "Sal"},
+      {"item": "Color (cúrcuma)"},
+      {"item": "Aceite"},
+      {"item": "Agua"}
+    ],
+    "steps": [
+      "Hogao: rallar el tomate y cortar finamente la cebolla larga y el cilantro. De la cebolla larga solo se usa el tallo verde.",
+      "Verter todo en una olla a fuego bajo, con un poco de aceite, agua, sal y color.",
+      "Mezclar bien, tapar y dejar reducir durante unos 20 minutos.",
+      "Patacones: pelar el plátano verde.",
+      "Cortarlo en pedazos medianos.",
+      "Freír en aceite caliente unos 3 minutos.",
+      "Sacarlos y, sin dejar que se enfríen, aplastarlos con alguna superficie plana que tengas a la mano.",
+      "Freírlos una segunda vez, ya aplastados.",
+      "Sacarlos cuando estén dorados.",
+      "Servir poniendo el hogao encima del patacón.",
+      "¡A disfrutar!"
+    ],
+    "tip": "Cada vez que saques los patacones de freír, ponlos un momento sobre papel de cocina. Así absorbe la grasa sobrante: quedarán más secos y, por ende, más crocantes."
+  },
+  "en": {
+    "title": "Patacones with hogao",
+    "summary": "Green plantain patacones, fried twice until golden and crispy, topped with a homemade hogao of tomato, spring onion and cilantro.",
+    "ingredients": [
+      {"item": "Green plantain"},
+      {"item": "Tomato"},
+      {"item": "Spring onion", "note": "green part only"},
+      {"item": "Cilantro"},
+      {"item": "Salt"},
+      {"item": "Turmeric (for color)"},
+      {"item": "Oil"},
+      {"item": "Water"}
+    ],
+    "steps": [
+      "Hogao: grate the tomato and finely chop the spring onion and cilantro. Use only the green part of the onion.",
+      "Put everything in a pot over low heat with a little oil, water, salt and turmeric.",
+      "Mix well, cover and let it reduce for about 20 minutes.",
+      "Patacones: peel the green plantain.",
+      "Cut it into medium pieces.",
+      "Fry them in hot oil for about 3 minutes.",
+      "Take them out and, before they cool down, flatten them with any flat surface you have at hand.",
+      "Fry them a second time, already flattened.",
+      "Take them out when they're golden.",
+      "Serve with the hogao on top of each patacón.",
+      "Enjoy!"
+    ],
+    "tip": "Every time you take the patacones out of the oil, put them on paper towels for a moment. This soaks up the extra oil, so they end up drier and crunchier."
+  }
+}
