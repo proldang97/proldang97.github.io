@@ -1,0 +1,65 @@
+{
+  "slug": "lasana-a-la-bolonesa",
+  "order": 14,
+  "category": "carnes",
+  "image": "lasana-a-la-bolonesa.jpg",
+  "video": {"platform": "YouTube", "url": "https://www.youtube.com/shorts/HOWhppX2V44"},
+  "es": {
+    "title": "Lasaña a la boloñesa",
+    "summary": "Capas de pasta, carne en salsa de tomate casera con vino y salsa bechamel, gratinadas al horno con queso parmesano.",
+    "ingredients": [
+      {"item": "Carne de res", "note": "en España: carne de ternera"},
+      {"item": "Zanahoria"},
+      {"item": "Apio"},
+      {"item": "Ajo"},
+      {"item": "Salsa bechamel"},
+      {"item": "Tomates"},
+      {"item": "Vino"},
+      {"item": "Orégano seco"},
+      {"item": "Queso parmesano"},
+      {"item": "Pasta de lasaña"},
+      {"item": "Aceite de oliva"},
+      {"item": "Sal"},
+      {"item": "Pimienta"}
+    ],
+    "steps": [
+      "Cocinar los tomates y retirar la cáscara una vez estén listos.",
+      "Licuarlos y pasarlos al sartén para que la salsa se cocine un poco.",
+      "Cocinar la carne y salpimentar.",
+      "Una vez hecha, retirar la carne y cocinar en la misma olla el apio, la zanahoria y el ajo.",
+      "Ya sofreídos, verter la salsa de tomate y la carne, junto con el orégano y una buena cantidad de vino.",
+      "Una vez reducida, armar la lasaña con capas de carne, pasta y salsa bechamel.",
+      "Finalizar con queso parmesano y llevar al horno a unos 200 °C hasta que esté dorada.",
+      "Sacar del horno y ¡a disfrutar!"
+    ]
+  },
+  "en": {
+    "title": "Lasagna Bolognese",
+    "summary": "Layers of pasta, beef in a homemade tomato and wine sauce, and béchamel, baked until golden with Parmesan on top.",
+    "ingredients": [
+      {"item": "Beef"},
+      {"item": "Carrot"},
+      {"item": "Celery"},
+      {"item": "Garlic"},
+      {"item": "Béchamel sauce"},
+      {"item": "Tomatoes"},
+      {"item": "Wine"},
+      {"item": "Dried oregano"},
+      {"item": "Parmesan cheese"},
+      {"item": "Lasagna sheets"},
+      {"item": "Olive oil"},
+      {"item": "Salt"},
+      {"item": "Pepper"}
+    ],
+    "steps": [
+      "Cook the tomatoes and peel them once they're ready.",
+      "Blend them and pour the sauce into a pan to cook a little.",
+      "Cook the beef and season with salt and pepper.",
+      "Once done, take the beef out and cook the celery, carrot and garlic in the same pot.",
+      "When they're sautéed, add the tomato sauce and the beef, along with the oregano and a good amount of wine.",
+      "Once the sauce has reduced, build the lasagna in layers of meat, pasta and béchamel.",
+      "Finish with Parmesan and bake at about 200°C until golden.",
+      "Take it out of the oven and enjoy!"
+    ]
+  }
+}
