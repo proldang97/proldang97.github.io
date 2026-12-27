@@ -156,6 +156,7 @@ a.card:hover h3 { color: var(--accent); }
 .btn:hover { border-color: var(--ink); }
 .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .btn.primary:hover { filter: brightness(1.06); }
+.video-alt { align-self: center; padding: 8px 6px; font-size: .9rem; color: var(--ink); text-underline-offset: 3px; }
 .panel h2 {
   font-size: 1.7rem; font-style: italic; display: flex; justify-content: space-between;
   align-items: baseline; gap: 12px; flex-wrap: wrap; padding-bottom: 12px; border-bottom: 1px solid var(--ink);

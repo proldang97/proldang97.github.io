@@ -4,7 +4,8 @@
   "category": "burgers",
   "image": "panne-cook.jpg",
   "cuisine": "Colombiana",
-  "video": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7264278449945120005"},
+  "video": {"platform": "YouTube", "url": "https://www.youtube.com/shorts/zSBiuPULs9U"},
+  "video_alt": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7264278449945120005"},
   "es": {
     "title": "Panne Cook",
     "summary": "Pan redondo relleno de tocino, carne y champiñones en una salsa blanca cremosa.",

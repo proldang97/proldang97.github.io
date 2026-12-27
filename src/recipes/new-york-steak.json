@@ -3,7 +3,8 @@
   "order": 9,
   "category": "carnes",
   "image": "new-york-steak.jpg",
-  "video": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7390916418314784006"},
+  "video": {"platform": "YouTube", "url": "https://www.youtube.com/shorts/1WKbafwf8lE"},
+  "video_alt": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7390916418314784006"},
   "es": {
     "title": "New York Steak",
     "summary": "Corte New York sellado en la sartén y terminado con mantequilla, con papas en bastones hechas en air fryer.",

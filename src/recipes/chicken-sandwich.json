@@ -3,7 +3,8 @@
   "order": 11,
   "category": "burgers",
   "image": "chicken-sandwich.jpg",
-  "video": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7333435427266923781"},
+  "video": {"platform": "YouTube", "url": "https://www.youtube.com/shorts/eU9aDrJbn2Q"},
+  "video_alt": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7333435427266923781"},
   "es": {
     "title": "Chicken sandwich",
     "summary": "Pechuga apanada en panko con paprika, ajo y orégano, frita hasta quedar dorada, con coleslaw de repollo morado y zanahoria en pan tostado.",

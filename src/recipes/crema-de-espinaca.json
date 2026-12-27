@@ -4,7 +4,8 @@
   "category": "cremas",
   "tags": ["vegetariana"],
   "image": "crema-de-espinaca.jpg",
-  "video": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7705941198422265106"},
+  "video": {"platform": "YouTube", "url": "https://www.youtube.com/shorts/4H9jLVnyt7U"},
+  "video_alt": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7705941198422265106"},
   "es": {
     "title": "Crema de espinaca",
     "summary": "Crema suave de espinacas, brócoli y patata, con un hilo de nata y patatas crujientes por encima.",

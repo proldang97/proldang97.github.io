@@ -3,7 +3,8 @@
   "order": 12,
   "category": "carnes",
   "image": "ceviche-de-chicharron.jpg",
-  "video": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7717033198160448786"},
+  "video": {"platform": "YouTube", "url": "https://www.youtube.com/shorts/QQU-5KQd1gI"},
+  "video_alt": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7717033198160448786"},
   "es": {
     "title": "Ceviche de chicharrón",
     "summary": "Chicharrón crujiente hecho en air fryer, bañado con cebolla roja en julianas, limón, cilantro y aceite de oliva.",

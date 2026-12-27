@@ -3,10 +3,8 @@
   "order": 2,
   "category": "burgers",
   "image": "hamburguesa-pr7.jpg",
-  "video": {
-    "platform": "TikTok",
-    "url": "https://www.tiktok.com/@proldan07/video/7361218821908139269"
-  },
+  "video": {"platform": "YouTube", "url": "https://www.youtube.com/shorts/IBeuRaDGiV4"},
+  "video_alt": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7361218821908139269"},
   "es": {
     "title": "Hamburguesa PR7",
     "summary": "Hamburguesa de tres carnes con queso, tocino, aros de cebolla y papas al airfryer.",

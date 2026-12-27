@@ -4,7 +4,8 @@
   "category": "mar",
   "image": "patacones-con-camaron.jpg",
   "cuisine": "Colombiana",
-  "video": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7259161203115642118"},
+  "video": {"platform": "YouTube", "url": "https://www.youtube.com/shorts/CBdWEbmLHi4"},
+  "video_alt": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7259161203115642118"},
   "es": {
     "title": "Patacones con camarón",
     "summary": "Patacón crujiente con camarones en salsa rosada, cebolla roja y cilantro.",

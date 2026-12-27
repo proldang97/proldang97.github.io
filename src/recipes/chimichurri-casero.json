@@ -4,7 +4,8 @@
   "category": "salsas",
   "tags": ["vegetariana"],
   "image": "chimichurri-casero.jpg",
-  "video": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7712195354921422098"},
+  "video": {"platform": "YouTube", "url": "https://www.youtube.com/shorts/6NRMVTrvUBE"},
+  "video_alt": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7712195354921422098"},
   "es": {
     "title": "Chimichurri casero",
     "summary": "Chimichurri de perejil fresco, orégano, ajo y un toque picante, que mejora cada vez que lo vuelves a preparar.",

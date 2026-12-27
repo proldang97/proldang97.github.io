@@ -4,7 +4,8 @@
   "category": "salsas",
   "tags": ["vegetariana"],
   "image": "salsa-verde.jpg",
-  "video": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7710300264099564818"},
+  "video": {"platform": "YouTube", "url": "https://www.youtube.com/shorts/SjaI8j2EDLE"},
+  "video_alt": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7710300264099564818"},
   "es": {
     "title": "Salsa verde",
     "summary": "Salsa cremosa de mayonesa, perejil y cilantro, con un toque dulce de miel y mostaza. Perfecta para papas, perros y hamburguesas.",

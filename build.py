@@ -243,14 +243,13 @@ def build_recipe(lang, rec):
     tip = ""
     if r.get("tip"):
         tip = f'<aside class="tip"><h2>💡 {escape(T(lang, "tip"))}</h2><p>{escape(r["tip"])}</p></aside>'
-    video = rec.get("video")
-    video_btn = ""
-    if video:
-        video_btn = (
-            f'<a class="btn primary" href="{escape(video["url"])}" target="_blank" rel="noopener" '
-            f'data-track="watch_video_click" data-p-recipe-name="{rec["slug"]}" '
-            f'data-p-platform="{video["platform"].lower()}">{escape(T(lang, "watch"))} ({escape(video["platform"])})</a>'
-        )
+    # "video" is the main button; "video_alt" is an optional smaller second link.
+    video_btn = "".join(
+        f'<a class="{cls}" href="{escape(v["url"])}" target="_blank" rel="noopener" '
+        f'data-track="watch_video_click" data-p-recipe-name="{rec["slug"]}" '
+        f'data-p-platform="{v["platform"].lower()}">{escape(T(lang, "watch"))} {escape(v["platform"])}</a>'
+        for v, cls in ((rec.get("video"), "btn primary"), (rec.get("video_alt"), "video-alt")) if v
+    )
     body = f"""<div class="wrap recipe-head">
   <a class="back" href="../index.html#recetas">← {escape(T(lang, 'back'))}</a>
 </div>

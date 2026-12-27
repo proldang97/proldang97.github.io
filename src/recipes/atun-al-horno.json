@@ -3,7 +3,8 @@
   "order": 4,
   "category": "mar",
   "image": "atun-al-horno.jpg",
-  "video": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7708515611923533062"},
+  "video": {"platform": "YouTube", "url": "https://www.youtube.com/shorts/ALtNIEko9MY"},
+  "video_alt": {"platform": "TikTok", "url": "https://www.tiktok.com/@proldan07/video/7708515611923533062"},
   "es": {
     "title": "Atún al horno",
     "summary": "Capas de puré de papa, atún y sofrito, con queso fundido y gratinado por encima.",
