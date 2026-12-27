@@ -29,6 +29,7 @@
     {"id": "mar", "emoji": "🐟", "es": "Del mar", "en": "Seafood"}
   ],
   "tags": [
+    {"id": "pasta", "emoji": "🍝", "es": "Pasta", "en": "Pasta"},
     {"id": "vegetariana", "emoji": "🌱", "es": "Vegetariana", "en": "Vegetarian"}
   ],
   "coming_soon": {
